@@ -1,0 +1,43 @@
+/* .poster {
+  overflow: hidden;
+  border-radius: 8px;
+  display: inline-block;
+} */
+
+.poster {
+  max-width: 70%;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+
+/*.poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+} */
+
+/* Sizes */
+.poster--small {
+  width: 100px;
+  height: 150px;
+}
+
+.poster--medium {
+  width: 150px;
+  height: 225px;
+}
+
+.poster--large {
+  width: 200px;
+  height: 300px;
+}
